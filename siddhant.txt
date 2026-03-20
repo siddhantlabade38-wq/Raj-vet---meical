@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SGZ WARRIOR13</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* INTRO SCREEN */
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: radial-gradient(circle, #000000, #1a0000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 9999;
+}
+
+#intro h1 {
+    font-size: 50px;
+    color: orange;
+    text-shadow: 0 0 20px red, 0 0 40px orange;
+    animation: glow 1.5s infinite alternate;
+}
+
+#intro p {
+    color: #ffcc70;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px red; }
+    to { text-shadow: 0 0 30px orange, 0 0 50px red; }
+}
+
+/* FIRE EFFECT */
+.fire {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('https://i.imgur.com/7b1Y7Rk.gif') center/cover no-repeat;
+    opacity: 0.4;
+}
+
+/* MAIN CONTENT */
+#main {
+    display: none;
+}
+
+header {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: orange;
+}
+
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: orange;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.videos {
+    background: #0a0a0a;
+    padding: 40px;
+    text-align: center;
+}
+
+iframe {
+    margin: 10px;
+    border-radius: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+    <div class="fire"></div>
+    <h1>SGZ WARRIOR13</h1>
+    <p>🔥 Enter the Arena 🔥</p>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="main">
+
+<header>
+    <h1>SGZ WARRIOR13</h1>
+</header>
+
+<section class="hero">
+    <h2>Welcome Warrior 🦂</h2>
+    <p>Gaming • Power • Domination</p>
+    <a href="https://youtube.com" target="_blank" class="btn">Subscribe</a>
+</section>
+
+<section class="videos">
+    <h2>Latest Videos</h2>
+
+    <!-- Replace with your videos -->
+    <iframe width="300" height="170" src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+    <iframe width="300" height="170" src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+
+</section>
+
+</div>
+
+<script>
+setTimeout(() => {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("main").style.display = "block";
+}, 4000); // intro lasts 4 seconds
+</script>
+
+</body>
+</html>
